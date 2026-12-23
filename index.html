@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALVIC Barbearia</title>
+<meta name="claude:search" content="Página de link na bio da ALVIC Barbearia, em Teresina. Mostra a logo sobre a foto do salão, botão de WhatsApp, serviços, foto da fachada e um mapa que abre a rota. Visual preto, dourado e prata, feito para celular. Landing page, cartão de visita digital.">
+<meta name="description" content="Cortes feitos com precisão. Corte, barba, acabamento e kids no Parque Ideal, Teresina - PI. Chame no WhatsApp.">
+<meta name="theme-color" content="#060504">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" as="image" href="img/salao.webp">
+<style>
+@font-face{font-family:Marcellus;src:url(fonts/marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#060504;--ink:#f4f1ea;--soft:#b9b2a5;--gold:#e8b23a;--led:#ffd27a;--line:#3a2e17}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--led);outline-offset:4px}
+h2{position:relative;font:400 clamp(42px,12.5vw,56px)/1.1 Marcellus,Georgia,serif;margin:0;padding-bottom:22px;text-align:center;color:var(--gold);background:linear-gradient(105deg,#fff0 44%,#fffbe9 50%,#fff0 56%) 130% 0/260% 100% no-repeat,linear-gradient(#ffeab0,#f0b93f 45%,#b87a1c 78%,#f3cd76);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brilho2 6s ease-in-out infinite}
+@keyframes brilho2{0%{background-position:130% 0,0 0}30%,100%{background-position:-30% 0,0 0}}
+h2::after{content:"";position:absolute;left:50%;bottom:4px;width:210px;height:7px;margin-left:-105px;background:radial-gradient(closest-side,#fff3cf,#f0b93f 22%,#e8b23a66 50%,#e8b23a00)}
+main{max-width:560px;margin:auto;background:var(--bg);position:relative;overflow:clip}
+@media(min-width:620px){main{box-shadow:0 0 0 1px #1d1810,0 0 120px #000}body{background:#0d0b08}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="po" aria-hidden="true"></canvas>
+<main>
+
+<style>
+.topo{position:relative;min-height:max(600px,100svh);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:0 24px 34px;overflow:hidden}
+.foto{position:absolute;inset:0 0 auto;height:72%;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 47%;transform-origin:42% 62%;will-change:transform}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(#06050455 0,#06050400 18%,#06050400 48%,#060504b8 74%,#060504 97%)}
+#po{position:fixed;z-index:4;inset:0;width:100%;height:100%;pointer-events:none}
+@media(min-width:520px){.topo{min-height:max(780px,100svh)}}
+.logo{position:relative;width:min(52vw,230px);margin:0;aspect-ratio:654/595}
+.logo img{width:100%}
+.logo::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff0 42%,#fff8e0 50%,#fff0 58%) 130% 0/260% 100% no-repeat;-webkit-mask:url(img/logo.webp) center/100% 100% no-repeat;mask:url(img/logo.webp) center/100% 100% no-repeat;animation:brilho 6s ease-in-out 1s infinite}
+@keyframes brilho{0%{background-position:130% 0}30%,100%{background-position:-30% 0}}
+.topo p{position:relative;font:400 23px/1.3 Marcellus,Georgia,serif;margin:14px 0 20px}
+.zap{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:62px;padding:10px 20px;border-radius:14px;background:linear-gradient(#f6cf6c,#dc9f26);color:#1a1204;font-weight:700;font-size:18px;box-shadow:0 10px 34px #e8b23a3d,inset 0 1px #fff3cf;transition:transform .15s}
+.zap:active{transform:scale(.98)}
+.zap svg{width:26px;height:26px;flex:none}
+</style>
+<header class="topo" id="topo">
+  <div class="foto"><img id="fundo" src="img/salao.webp" alt="Salão da ALVIC Barbearia, com cadeira, espelho iluminado e luz dourada no teto" width="720" height="1280"></div>
+  <h1 class="logo"><img src="img/logo.webp" alt="ALVIC Barbearia" width="654" height="595"></h1>
+  <p>Cortes feitos com precisão</p>
+  <a class="zap" id="zap" target="_blank" rel="noopener" href="https://wa.me/558681355720?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio.">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.08-.3-.15-1.25-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.59-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88a9.82 9.82 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.8 11.8 0 0 0-3.48-8.4"/></svg>
+    Chamar no WhatsApp
+  </a>
+</header>
+
+<style>
+.led{display:block;width:100%;height:74px;overflow:visible;margin-top:30px}
+.led path{fill:none;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 1.6s cubic-bezier(.5,0,.2,1)}
+.led .b{stroke:#e8942a;stroke-width:12;opacity:.2}.led .m{stroke:#f0a83c;stroke-width:6;opacity:.45}.led .l{stroke:#ffe9b8;stroke-width:2.5}
+.js .led:not(.on) path{stroke-dashoffset:1}
+.serv{position:relative;padding:14px 0 0}
+.serv h2,.serv ul{margin-inline:24px}
+.serv figure{--p:1;margin:22px 0 0;position:relative;overflow:hidden;aspect-ratio:1/1}
+.serv figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.serv .cinza{filter:grayscale(1) brightness(.42)}
+.serv .cor{clip-path:polygon(0 0,calc(var(--p)*135%) 0,calc(var(--p)*135% - 35%) 100%,0 100%)}
+.lamina{position:absolute;top:-2%;height:104%;width:35%;left:calc(var(--p)*135% - 35%);pointer-events:none}
+.lamina svg{width:100%;height:100%;overflow:visible}
+.serv figure::after{content:"";position:absolute;inset:0;background:linear-gradient(#060504 0,#06050400 16%,#06050400 56%,#060504 100%)}
+.serv ul{list-style:none;padding:0;margin-top:-34px;position:relative}
+.serv li{position:relative;display:flex;align-items:baseline;gap:14px;padding:15px 0;font-size:15px;line-height:1.4;color:var(--soft);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.serv li b{flex:0 0 116px;font:400 21px/1.2 Marcellus,Georgia,serif;color:var(--ink)}
+.serv li::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,var(--gold),var(--line) 60%);transform-origin:0 0;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.serv li:last-child::after{display:none}
+.js .serv li:not(.on){transform:translateX(36px)}
+.js .serv li:not(.on)::after{transform:scaleX(0)}
+</style>
+<section class="serv">
+  <svg class="led" viewBox="0 0 400 74" preserveAspectRatio="none" aria-hidden="true"><path class="b" pathLength="1" d="M0 4 L150 62 L400 22"/><path class="m" pathLength="1" d="M0 4 L150 62 L400 22"/><path class="l" pathLength="1" d="M0 4 L150 62 L400 22"/></svg>
+  <h2 style="margin-top:34px">Serviços</h2>
+  <figure id="corte">
+    <img class="cinza" src="img/corte.webp" alt="" loading="lazy">
+    <img class="cor" src="img/corte.webp" alt="Barbeiro da ALVIC fazendo um corte na máquina" loading="lazy">
+    <div class="lamina" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none" fill="none"><path d="M100 0L0 100" stroke="#f0a83c" stroke-width="9" opacity=".3" vector-effect="non-scaling-stroke"/><path d="M100 0L0 100" stroke="#ffe9b8" stroke-width="2.500" vector-effect="non-scaling-stroke"/></svg></div>
+  </figure>
+  <ul>
+    <li><b>Corte</b>Especializado, no seu estilo</li>
+    <li><b>Barba</b>Desenhada e alinhada</li>
+    <li><b>Acabamento</b>Contornos na régua</li>
+    <li><b>Kids</b>Preparado para a criançada</li>
+  </ul>
+</section>
+
+<style>
+.loc{padding-bottom:8px}
+.loc h2{margin:34px 24px 22px}
+.fach{--luz:1;margin:0;position:relative;overflow:hidden}
+.fach img{width:100%;aspect-ratio:818/1400;object-fit:cover;transform-origin:45% 20%}
+.fach i{position:absolute;inset:0;background:#060504;opacity:calc((1 - var(--luz))*.8)}
+.fach::after{content:"";position:absolute;inset:0;background:linear-gradient(#06050400 82%,#060504 99%)}
+address{font-style:normal;padding:16px 18px 14px;font-size:15px;color:var(--soft)}
+address b{display:block;font-size:17px;line-height:1.35;font-weight:700;color:var(--ink);margin-bottom:3px}
+.mapa{display:block;position:relative;margin:-14px 24px 0;border-radius:18px;overflow:hidden;border:2px solid #b98a2c;background:#14110b;transition:transform .15s}
+.mapa:active{transform:scale(.985)}
+.mapa img{width:100%}
+.mapa div{position:relative}
+.mapa i{position:absolute;left:67.8%;top:53%;width:64px;height:64px;margin:-32px;border-radius:50%;border:3px solid #ea4335;opacity:0;animation:pulso 2.6s ease-out infinite}
+.mapa i+i{animation-delay:1.3s}
+@keyframes pulso{0%{transform:scale(.1);opacity:.9}100%{transform:scale(1);opacity:0}}
+.mapa span{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:10px 16px;font-weight:700;font-size:17px;color:var(--led)}
+.mapa svg{width:22px;height:22px;flex:none}
+.cred{margin:8px 24px 0;font-size:13px;color:#8f887b}
+</style>
+<section class="loc">
+  <svg class="led" viewBox="0 0 400 74" preserveAspectRatio="none" aria-hidden="true"><path class="b" pathLength="1" d="M400 4 L250 62 L0 22"/><path class="m" pathLength="1" d="M400 4 L250 62 L0 22"/><path class="l" pathLength="1" d="M400 4 L250 62 L0 22"/></svg>
+  <h2>Onde estamos</h2>
+  <figure class="fach" id="fach"><img src="img/fachada.webp" alt="Fachada da ALVIC Barbearia" width="818" height="1400" loading="lazy"><i></i></figure>
+  <a class="mapa" target="_blank" rel="noopener" href="https://maps.app.goo.gl/KR3UAM1DUpF4tvxF9">
+    <div><img src="img/mapa-claro.webp" alt="Mapa com a barbearia na Av. Noé Mendes, perto da rotatória e da Autoescola Destack" width="946" height="684" loading="lazy"><i></i><i></i></div>
+    <address><b>Av. Noé Mendes, Qd. 300, Lt. 11</b>Parque Ideal, Teresina - PI</address>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.6 7-12.2A7 7 0 0 0 5 9.800C5 15.400 12 22 12 22z"/><circle cx="12" cy="9.800" r="2.500"/></svg>Toque para abrir no Maps</span>
+  </a>
+  <p class="cred">Mapa: Google Maps</p>
+</section>
+
+<style>
+footer{padding:44px 24px 120px;text-align:center;color:#8f887b;font-size:14px}
+footer a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;color:var(--ink);font-size:17px;font-weight:600}
+footer svg{width:24px;height:24px;color:var(--gold)}
+footer p{margin:8px 0 0}
+footer p a{min-height:44px;padding:0 4px;font-size:14px;color:var(--led)}
+.fixo{position:fixed;z-index:5;left:0;right:0;bottom:0;max-width:560px;margin:auto;padding:26px 24px calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(#06050400,#060504 45%);transform:translateY(110%);visibility:hidden;transition:transform .3s,visibility .3s}
+.fixo.on{transform:none;visibility:visible}
+.fixo .zap{min-height:56px;font-size:17px}
+</style>
+<footer>
+  <a target="_blank" rel="noopener" href="https://www.instagram.com/alvicbarbearia_/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.300" cy="6.700" r=".7" fill="currentColor"/></svg>@alvicbarbearia_</a>
+  <p>ALVIC Barbearia</p>
+  <p>Feito por <a target="_blank" rel="noopener" href="https://www.instagram.com/nuellpv/">@nuellpv</a></p>
+</footer>
+<div class="fixo" id="fixo"></div>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// botão do WhatsApp fixo: aparece quando o do topo sai da tela
+const copia=$('zap').cloneNode(true);copia.removeAttribute('id');$('fixo').append(copia);
+const verBotao=new IntersectionObserver(([e])=>$('fixo').classList.toggle('on',!e.isIntersecting));
+verBotao.observe($('zap'));
+
+// linhas de luz se acendem ao aparecer
+document.documentElement.classList.add('js');
+const verLed=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.4});
+document.querySelectorAll('.led,.serv li').forEach(l=>verLed.observe(l));
+
+if(!calmo){
+  const lim=v=>Math.max(0,Math.min(1,v));
+  const corte=$('corte'),fach=$('fach'),fotoF=fach.querySelector('img');
+  let espera=0,antes=scrollY,vento=0;
+  // efeitos ligados à rolagem
+  const rolar=()=>{
+    espera=0;const H=innerHeight,c=corte.getBoundingClientRect(),f=fach.getBoundingClientRect();
+    // o salão se aproxima
+    $('fundo').style.transform=`scale(${1+lim(scrollY/H)*.35})`;
+    // a lâmina de luz passa e a foto ganha cor
+    corte.style.setProperty('--p',lim((H*.88-c.top)/(H*.62)).toFixed(3));
+    // o letreiro acende e a fachada se afasta
+    const p=lim((H*.9-f.top)/(H*.6));
+    fach.style.setProperty('--luz',p.toFixed(3));
+    fotoF.style.transform=`scale(${1.16-p*.16})`;
+    vento=Math.max(-14,Math.min(14,vento+(scrollY-antes)*.06));antes=scrollY;
+  };
+  const pedir=()=>{espera||=requestAnimationFrame(rolar)};
+  addEventListener('scroll',pedir,{passive:true});addEventListener('resize',pedir);rolar();
+
+  // poeira dourada na página toda, empurrada pela rolagem
+  const c=$('po'),x=c.getContext('2d');let w,h;const g=[];
+  const medir=()=>{const d=Math.min(2,devicePixelRatio||1);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)};
+  medir();addEventListener('resize',medir);
+  for(let i=0;i<46;i++)g.push({x:Math.random(),y:Math.random(),r:.6+Math.random()**2*2,v:.15+Math.random()*.4,f:Math.random()*6.3});
+  const passo=t=>{
+    x.clearRect(0,0,w,h);x.fillStyle='#ffd98a';vento*=.93;
+    const larg=Math.min(w,560),ini=(w-larg)/2;
+    for(const p of g){
+      p.y-=(p.v+vento*p.r*.35)/h;p.y=(p.y%1+1)%1;
+      x.globalAlpha=(.2+.55*Math.abs(Math.sin(t/1500+p.f)))*Math.min(1,p.y*6,(1-p.y)*6);
+      x.beginPath();x.ellipse(ini+p.x*larg+Math.sin(t/2600+p.f)*12,p.y*h,p.r,p.r+Math.abs(vento)*p.r*.5,0,0,6.3);x.fill();
+    }
+    requestAnimationFrame(passo);
+  };
+  requestAnimationFrame(passo);
+}
+}
+</script>
+</body>
+</html>
